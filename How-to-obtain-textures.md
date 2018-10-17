@@ -17,3 +17,12 @@ Next, extract all the main files on to your main directory of Monster Hunter Wor
 ## Monsters, UI, Backgrounds, etc textures
 
 If you want to edit every other texture, you'll need to download MHVuze's [World Chunk Tool](https://www.nexusmods.com/monsterhunterworld/mods/6)
+
+
+![](https://cdn.discordapp.com/attachments/500939877551177730/502013865878618122/unknown.png)
+
+Extract WorldChunkTool.exe into the chunk folder of your main directory of Monster Hunter World. Drag chunk0.bin, chunk1.bin, chunk2.bin and future chunk additions on to WorldChunkTool.exe. Upon dragging a bin file to WorldChunkTool.exe, the tool will process the chunk and after it is finished it will ask you if you want to continue. Press enter to continue the extraction.
+
+![](https://cdn.discordapp.com/attachments/500939877551177730/502023510244196352/unknown.png)
+
+After you have extracted everything out of the .bin files, you should have chunk0, chunk1, etc folders. In those folders are files for almost if not, everything in the game. The textures you want will be in the chunk folders. Remember that you will need to put the files into nativePC in the same directory order as the chunk folders to get it to work.
