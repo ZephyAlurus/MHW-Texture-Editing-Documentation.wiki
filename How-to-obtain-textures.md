@@ -1,6 +1,6 @@
 In order to start texture editing, you'll need to obtain textures to edit.
 
-# Editing Player faces, Equipment, Weapons, and Npc textures
+## Editing Player faces, Equipment, Weapons, and Npc textures
 download MHVuze's [Low Texture Resolution Workaround](https://www.nexusmods.com/monsterhunterworld/mods/46)
 
 ![](https://cdn.discordapp.com/attachments/500939877551177730/500939901886267392/unknown.png)
