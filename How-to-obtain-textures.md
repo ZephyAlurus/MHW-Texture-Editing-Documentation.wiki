@@ -1,4 +1,5 @@
 In order to start texture editing, you'll need to obtain textures to edit. 
+<span style="color:red"> **NOTE: Texture editing has not been explicitly stated that it will not be banned by Capcom, if/when bans are issued. Any modification you do to the game are at your own risk. If you are concerned about bans, you may want to consider not modding.** </span>
 
 ## Editing Player faces, Equipment, Weapons, and Npc textures
 
