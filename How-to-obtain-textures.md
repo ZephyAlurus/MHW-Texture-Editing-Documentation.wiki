@@ -20,6 +20,7 @@ Next, extract all the main files on to your main directory of Monster Hunter Wor
 
 If you want to edit every other texture, you'll need to download MHVuze's [World Chunk Tool](https://www.nexusmods.com/monsterhunterworld/mods/6)
 
+**NOTE: Before using this tool, you should make sure you have at least 80gb of free space left on the drive before attempting to extract the files.**
 
 ![](https://cdn.discordapp.com/attachments/500939877551177730/502013865878618122/unknown.png)
 
