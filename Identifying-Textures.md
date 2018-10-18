@@ -20,6 +20,8 @@ RMT.Tex - ???
 
 ## List of Armors  
 
+**pl = player armor folder**
+
 pl001_0000 = Leather α + ß  
 pl002_0000 = Hunter's α + ß  
 pl003_0000 = Bone α + ß  
@@ -127,6 +129,8 @@ _Credit to Zindea, Hakim3i, and ZephyAlurus_
 
 ## List of Monsters
 
+**em = enemy folder**
+
 EM001 = Rathian  
 EM001_01 = Pink Rathian  
 EM001_99 = ??? Rathian  
@@ -191,6 +195,8 @@ EMS061_02 = Golden Tribe
 _Credit to MHVuze_
 
 ## List of Weapons
+
+**wp = weapons folder**
 
 ### Bow
 **bow = Bow folder**
