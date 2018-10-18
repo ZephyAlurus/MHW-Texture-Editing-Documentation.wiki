@@ -1,8 +1,10 @@
 Looking at all the files in the chunk/nativePC folder can be confusing and hard to figure out what file is what in the start. These lists and resources are here for you to find the armor, monster, or weapon files you need to find to make your Monster Hunter World mod.
 
-- [List of Armor Ids](#sub-heading)  
-- [List of Monster Ids](#sub-heading-1)  
-- [List of Weapon Ids](#sub-heading-2)
+- [List of Armor Ids](#list-of-armors)
+- [List of Monster Ids](#list-of-monsters)  
+- [List of Weapon Ids](#list-of-weapons)
+
+<!-- toc -->
 
 ### Types of Files
 
