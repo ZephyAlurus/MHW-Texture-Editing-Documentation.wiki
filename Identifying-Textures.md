@@ -1,4 +1,10 @@
-**Types of Files**
+Looking at all the files in the chunk/nativePC folder can be confusing and hard to figure out what file is what in the start. These lists and resources are here for you to find the armor, monster, or weapon files you need to find to make your Monster Hunter World mod.
+
+- [List of Armor Ids](#sub-heading)  
+- [List of Monster Ids](#sub-heading-1)  
+- [List of Weapon Ids](#sub-heading-2)
+
+### Types of Files
 
 BML.Tex - Bitmap texture, generally the bulk of what you'll see in game  
 BM.Tex - Bitmap textures that uses semi-transparent material  
@@ -180,5 +186,32 @@ EMS061_02 = Golden Tribe
 
 _Credit to MHVuze_
 
+## List of Weapons
 
-List of Weapons
+### bow = Bow  
+
+**Starting Trees**  
+bs_bow001 = Iron Bow I (Ore)  
+bs_bow002 = Blacksteel Bow I (Blacksteel)  
+bs_bow003 = Hunter's Bow I (Bone)  
+bs_bow004 = Dragonbone Bow I (Dragonbone)
+
+**Final Tier**  
+bow001 = Icesteel Bow + Daora's Sagittarii (Blacksteel)  
+bow002 = Diablos Coilbender (Diablos)
+
+caxe = Charge Blade
+emblem = Emblem on every weapon  
+gun = Gunlance  
+ham = Hammer  
+hbg = Heavy Bowgun  
+hue = Hunting Horn  
+lan = Lance  
+lbg = Light Bowgun  
+mus = Insect Glaive's Kinsect  
+one = Sword and Shield  
+rod = Insect Glaive  
+saxe = Switch Axe  
+sou = Dual Blades  
+swo = Long Sword  
+two = Great Sword
