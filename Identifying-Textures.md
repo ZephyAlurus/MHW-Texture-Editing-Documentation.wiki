@@ -1,15 +1,184 @@
-Types of Files
+**Types of Files**
 
-BM.Tex - Bitmap texture, generally the bulk of what you'll see in game  
-BML.Tex - Bitmap textures that uses semi-transparent material  
+BML.Tex - Bitmap texture, generally the bulk of what you'll see in game  
+BM.Tex - Bitmap textures that uses semi-transparent material  
 CMM.Tex - Textures that determine what areas can be color customizable  
 NM.Tex - Normal Map Textures, Used to create depth on textures without changing the model  
 EM.Tex - ???  
 RMT.Tex - ???  
 
 
-List of Armors
+## List of Armors  
 
-List of Monsters
+pl001_0000 = Leather α + ß  
+pl002_0000 = Hunter's α + ß  
+pl003_0000 = Bone α + ß  
+pl004_0000 = Alloy α + ß  
+pl005_0000 = Kestodon α + ß  
+pl006_0000 = Gajau α + ß  
+pl007_0000 = Vespoid α + ß  
+pl008_0000 = Jagras α + ß  
+pl009_0000 = Kulu α + ß  
+pl010_0000 = Pukei α  
+pl010_0010 = Pukei ß  
+pl011_0000 = Jyura α + ß  
+pl012_0000 = Barroth α + ß  
+pl013_0000 = Kadachi α + ß  
+pl014_0000 = Chainmail α + ß  
+pl015_0000 = Gastodon α + ß  
+pl016_0000 = Barnos α + ß  
+pl017_0000 = Hornetaur α + ß  
+pl018_0000 = Origin  
+pl019_0000 = Butterfly α + ß  
+pl020_0000 = Anja α  
+pl020_0010 = Anja ß  
+pl021_0000 = Rathian α  
+pl021_0010 = Rathian ß  
+pl021_0100 = Rath Heart α  
+pl021_0110 = Rath Heart ß  
+pl022_0000 = Jirros α + ß  
+pl023_0000 = Tzitzi α + ß  
+pl024_0000 = Lumu α + ß  
+pl025_0000 = High Metal α + ß  
+pl026_0000 = Death Stench α + ß  
+pl027_0000 = Legiana α  
+pl027_0010 = Legiana ß  
+pl028_0000 = Baan α  
+pl028_0010 = Baan ß  
+pl029_0000 = Odogaron α  
+pl029_0010 = Odogaron ß  
+pl030_0000 = Nergigante α  
+pl030_0010 = Nergigante ß  
+pl031_0000 = Ingot α + ß  
+pl032_0000 = Vaal Hazak α  
+pl032_0010 = Vaal Hazak ß  
+pl032_0020 = Vaal Hazak γ  
+pl033_0000 = Rathalos α  
+pl033_0010 = Rathalos ß  
+pl033_0100 = Rath Soul α  
+pl033_0110 = Rath Soul ß  
+pl034_0000 = Diablos α  
+pl034_0010 = Diablos ß  
+pl034_0100 = Diablos Nero α  
+pl034_0110 = Diablos Nero ß  
+pl035_0000 = Kirin α  
+pl035_0010 = Kirin ß  
+pl035_0020 = Kirin γ  
+pl036_0000 = Brigade α + ß  
+pl037_0000 = Pulverizing Feather α  
+pl038_0000 = Zorah α  
+pl038_0010 = Zorah ß  
+pl039_0000 = Dodogama α + ß  
+pl040_0000 = Lavasioth α  
+pl040_0010 = Lavasioth ß  
+pl041_0000 = Uragaan α  
+pl041_0010 = Uragaan ß  
+pl042_0000 = Bazel α  
+pl042_0010 = Bazel ß  
+pl043_0000 = Damascus α  
+pl043_0010 = Damascus ß  
+pl044_0000 = Dober α + ß  
+pl045_0000 = Xeno'jiiva α  
+pl045_0010 = Xeno'jiiva ß  
+pl046_0000 = Teostra α  
+pl046_0010 = Teostra ß  
+pl046_0020 = Teostra γ  
+pl047_0000 = Kushala α  
+pl047_0010 = Kushala ß  
+pl047_0020 = Kushala γ  
+pl048_0000 = Guild Cross α + ß  
+pl050_0000 = Deviljho α  
+pl050_0010 = Deviljho ß  
+pl053_0000 = Commission α + ß  
+pl054_0000 = Skull α  
+pl055_0000 = Faux Felyne α  
+pl056_0000 = Mosswine Mask α  
+pl056_0010 = Mosswine Mask ß  
+pl057_0000 = Butterfly/Queen Beetle α + ß  
+pl058_0000 = Shamos α + ß  
+pl059_0000 = Dragonseal Earrings α  
+pl060_0000 = Strategist α  
+pl061_0000 = Dragonking α  
+pl062_0000 = Shadow Shades α  
+pl063_0000 = Sealed Eyepatch α  
+pl064_0000 = Wiggler Head α  
+pl065_0000 = Kulu-Ya-Ku Head α  
+pl066_0000 = Bushi "Sabi" (Layered)  
+pl066_0010 = Bushi "Homura" (Layered)  
+pl067_0000 = Samurai (Layered)  
+pl074_0000 = Blossom α  
+pl075_0000 = Diver α  
+pl076_0000 = Harvest α  
+pl117_0000 = Butterfly (Layered)  
+pl500_0000 = Underwear α  
+pl501_0010 = Underwear ß  
+
+_Credit to Zindea, Hakim3i, and ZephyAlurus_
+
+## List of Monsters
+
+EM001 = Rathian  
+EM001_01 = Pink Rathian  
+EM001_99 = ??? Rathian  
+EM002 = Rathalos  
+EM002_01 = Azure Rathalos  
+EM007 = Diablos  
+EM007_01 = Black Diablos  
+EM011 = Kirin  
+EM024 = Kushala Daora  
+EM026 = Lunastra
+EM027 = Teostra  
+EM036 = Lavasioth  
+EM043 = Deviljho  
+EM044 = Barroth  
+EM045 = Uragaan  
+EM050 = Unavailable  
+EM100 = Anjanath  
+EM101 = Great Jagras  
+EM102 = Pukei-Pukei  
+EM103 = Nergigante  
+EM105 = Xeno'jiiva  
+EM106 = Zorah Magdaros  
+EM107 = Kulu-Ya-Ku  
+EM107_01 = Tzitzi-Ya-Ku  
+EM108 = Jyuratodus  
+EM109 = Tobi-Kadachi  
+EM110 = Paolumu  
+EM111 = Legiana
+EM112 = Great Girros  
+EM113 = Odogaron  
+EM114 = Radobaan  
+EM115 = Vaal Hazak  
+EM116 = Dodogama  
+EM117 = Kulve Taroth  
+EM118 = Bazelgeuse  
+EM121_01 = Unavailable
+EMS001 = Aptonoth  
+EMS002 = Apceros  
+EMS003 = Kelbi  
+EMS003_05 = Kelbi
+EMS004 = Mosswine  
+EMS005 = Hornetaur
+EMS006 = Vespoid  
+EMS029 = Gajau  
+EMS049 = Jagras  
+EMS050 = Mernos  
+EMS051 = Kestodon (Male)  
+EMS051_05 = Kestodon (Female)  
+EMS051_99 = Kestodon  
+EMS053 = Raphinos  
+EMS054 = Shamos  
+EMS055 = Barnos  
+EMS056 = Girros  
+EMS057 = Invalid messsage  
+EMS058 = Gastodon  
+EMS059 = Noios  
+EMS060_00 = Magmacore  
+EMS060_01 = Magmacore
+EMS061 = Gajalaka  
+EMS061_02 = Golden Tribe  
+
+_Credit to MHVuze_
+
 
 List of Weapons
