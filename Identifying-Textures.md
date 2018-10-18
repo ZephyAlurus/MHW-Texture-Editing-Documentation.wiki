@@ -4,6 +4,7 @@ Looking at all the files in the chunk/nativePC folder can be confusing and hard 
 - [List of Monster Ids](#list-of-monsters)  
 - [List of Weapon Ids](#list-of-weapons)
   * [Bows](#bow)
+  * [Charge Blade](#charge-blade)
 
 <!-- toc -->
 
@@ -192,7 +193,7 @@ _Credit to MHVuze_
 ## List of Weapons
 
 ### Bow
-**bow = Bow Folder**
+**bow = Bow folder**
 
 **Starting Trees**  
 bs_bow001 = Iron Bow I (Ore)  
@@ -211,7 +212,23 @@ bow007 = Cross Hunter's Bow + Great Hunter's Bow (Workshop Weapon)
 bow008 = Galebender + Cera Coilbender (Diablos)  
 bow009 = Insurgent's Bow + Villainous Brace (Deviljho)
 
-caxe = Charge Blade
+**Parts**  
+op_bow001 = Nergal Whisper (Nergigante)  
+op_bow002 = Hazak Velos I/II (Vaal Hazak)  
+op_bow003 = Xeno Metora (Xeno'jiiva)  
+op_bow004 = Rathslinger I/II/III (Rathalos)  
+op_bow005 = Kulu Arrow I/II/III + Archer's Dance I/II/III (Kulu-Ya-Ku)  
+op_bow006 = Glacial Arrow I/II (Legiana)  
+op_bow007 = Diablos Bow I/II (Diablos)  
+op_bow008 = Blooming Arch I/II/III + Datura String I/II/III (Pukei-Pukei)  
+op_bow009 = Princess Arrow I/II/III (Rathian)  
+op_bow010 = Pulsar Bow I/II/III (Tobi-Kadachi)  
+op_bow011 = Blazing Bow I/II + Anja Arch I/II/III (Anjanath)  
+
+### Charge Blade  
+**caxe = Charge Blade folder**
+
+**Starting Trees**  
 emblem = Emblem on every weapon  
 gun = Gunlance  
 ham = Hammer  
