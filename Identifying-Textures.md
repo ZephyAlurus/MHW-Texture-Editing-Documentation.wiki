@@ -3,6 +3,7 @@ Looking at all the files in the chunk/nativePC folder can be confusing and hard 
 - [List of Armor Ids](#list-of-armors)
 - [List of Monster Ids](#list-of-monsters)  
 - [List of Weapon Ids](#list-of-weapons)
+  * [Bows](#bow)
 
 <!-- toc -->
 
@@ -160,13 +161,13 @@ EM115 = Vaal Hazak
 EM116 = Dodogama  
 EM117 = Kulve Taroth  
 EM118 = Bazelgeuse  
-EM121_01 = Unavailable
+EM121_01 = Unavailable  
 EMS001 = Aptonoth  
 EMS002 = Apceros  
 EMS003 = Kelbi  
-EMS003_05 = Kelbi
+EMS003_05 = Kelbi  
 EMS004 = Mosswine  
-EMS005 = Hornetaur
+EMS005 = Hornetaur  
 EMS006 = Vespoid  
 EMS029 = Gajau  
 EMS049 = Jagras  
@@ -190,7 +191,8 @@ _Credit to MHVuze_
 
 ## List of Weapons
 
-### bow = Bow  
+### Bow
+**bow = Bow Folder**
 
 **Starting Trees**  
 bs_bow001 = Iron Bow I (Ore)  
@@ -200,7 +202,14 @@ bs_bow004 = Dragonbone Bow I (Dragonbone)
 
 **Final Tier**  
 bow001 = Icesteel Bow + Daora's Sagittarii (Blacksteel)  
-bow002 = Diablos Coilbender (Diablos)
+bow002 = Diablos Coilbender (Diablos)  
+bow003 = Gigacles (Uragaan)  
+bow004 = Doom's Shaft (Nergigante)  
+bow005 = Snowfletcher + Legia Snowfletcher (Legiana)  
+bow006 = Kadachi Strikebow + Flying Kadachi Strikebow (Tobi-Kadachi) 
+bow007 = Cross Hunter's Bow + Great Hunter's Bow (Workshop Weapon)
+bow008 = Galebender + Cera Coilbender (Diablos)  
+bow009 = Insurgent's Bow + Villainous Brace (Deviljho)
 
 caxe = Charge Blade
 emblem = Emblem on every weapon  
@@ -217,3 +226,5 @@ saxe = Switch Axe
 sou = Dual Blades  
 swo = Long Sword  
 two = Great Sword
+
+_Credit to 6M6D6 and ZephyAlurus_
