@@ -201,21 +201,21 @@ _Credit to MHVuze_
 ### Bow
 **bow = Bow folder**
 
-**Starting Trees**  
+**Base Models**  
 bs_bow001 = Iron Bow I (Ore)  
 bs_bow002 = Blacksteel Bow I (Blacksteel)  
 bs_bow003 = Hunter's Bow I (Bone)  
 bs_bow004 = Dragonbone Bow I (Dragonbone)
 
-**Final Tier**  
-bow001 = Icesteel Bow + Daora's Sagittarii (Blacksteel)  
+**Final Tier Models**  
+bow001 = Icesteel Bow + Daora's Sagittarii (Kushala)  
 bow002 = Diablos Coilbender (Diablos)  
 bow003 = Gigacles (Uragaan)  
 bow004 = Doom's Shaft (Nergigante)  
 bow005 = Snowfletcher + Legia Snowfletcher (Legiana)  
 bow006 = Kadachi Strikebow + Flying Kadachi Strikebow (Tobi-Kadachi)  
 bow007 = Cross Hunter's Bow + Great Hunter's Bow (Workshop Weapon)  
-bow008 = Galebender + Cera Coilbender (Diablos)  
+bow008 = Galebender + Cera Coilbender (Black Diablos)  
 bow009 = Insurgent's Bow + Villainous Brace (Deviljho)
 
 **Parts**  
@@ -234,7 +234,35 @@ op_bow011 = Blazing Bow I/II + Anja Arch I/II/III (Anjanath)
 ### Charge Blade  
 **caxe = Charge Blade folder**
 
-**Starting Trees**  
+**Base Models**  
+bs_caxe001 = Proto Commission Axe (Ore)  
+bs_caxe002 = Jyura Depth (Ore II)  
+bs_caxe003 = Bone Strongarm (Bone + Dragonbone)  
+bs_caxe004 = Jagras Strongarm + Girros Strongarm (Bone II)  
+
+**Final Tier Models**  
+caxe001 = Daora's Casca + Daora's Thwartoise (Kushala)  
+caxe002 = Dear Lutemis + Dear Lutemia (Rathian)  
+caxe003 = Axelion Blade + Halberion Blade (Rathalos)  
+caxe004 = Devastation's Thorn (Nergigante)  
+caxe005 = Hate's Undying Flame + Odium (Odogaron)  
+caxe006 = Magda Manus + Avenging Magda Manus (Zorah Magdaros)  
+caxe007 = Dear Hecatel + Dear Hecatelia (Pink Rathian)  
+caxe008 = Tyrant's Charge Blade + Oppressor's Charge Blade (Deviljho)  
+
+**Parts**  
+op_caxe001 = Jagras Strongarm I/II/III + Jagras Escudo I/II/III (Great Jagras)  
+op_caxe002 = Mudslide Blade I/II/III + Jyura Depth I/II/III (Jyuradotus)  
+op_caxe003 = Pulsar Strongarm I/II/III + Kadachi Kaina I/II/III (Tobi-Kadachi)  
+op_caxe004 = Nergal Lacerator (Nergigante)  
+op_caxe005 = Girros Strongarm I/II + Girros Nadja I/II/III (Great Girros)  
+op_caxe006 = Garon Strongarm I/II (Odogaron)  
+op_caxe007 = Hazak Aspida I/II (Vaal Hazak)  
+op_caxe008 = Rathsblade I/II (Rathalos)  
+op_caxe009 = Diablos Wall I/II + Diablos Tyrannis I/II (Diablos)  
+op_caxe010 = Gama Silt I/II (Dodogama)  
+
+
 emblem = Emblem on every weapon  
 gun = Gunlance  
 ham = Hammer  
