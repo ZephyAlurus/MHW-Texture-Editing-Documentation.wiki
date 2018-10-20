@@ -5,6 +5,7 @@ Looking at all the files in the chunk/nativePC folder can be confusing and hard 
 - [List of Weapon Ids](#list-of-weapons)
   * [Bows](#bow)
   * [Charge Blade](#charge-blade)
+  * [Gunlance](#gunlance)
 
 <!-- toc -->
 
@@ -261,10 +262,13 @@ op_caxe007 = Hazak Aspida I/II (Vaal Hazak)
 op_caxe008 = Rathsblade I/II (Rathalos)  
 op_caxe009 = Diablos Wall I/II + Diablos Tyrannis I/II (Diablos)  
 op_caxe010 = Gama Silt I/II (Dodogama)  
+op_caxe011 = Xeno Ra'atz (Xeno'jiiva)
 
+### Gunlance
+**gun = Gunlance**  
 
-emblem = Emblem on every weapon  
-gun = Gunlance  
+**Base Models** 
+
 ham = Hammer  
 hbg = Heavy Bowgun  
 hue = Hunting Horn  
