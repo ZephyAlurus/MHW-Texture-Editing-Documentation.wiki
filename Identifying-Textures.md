@@ -265,11 +265,58 @@ op_caxe010 = Gama Silt I/II (Dodogama)
 op_caxe011 = Xeno Ra'atz (Xeno'jiiva)
 
 ### Gunlance
-**gun = Gunlance**  
+**gun = Gunlance folder**  
 
-**Base Models** 
+**Base Models**  
+bs_gun001 = 
+bs_gun002 = 
+bs_gun003 = 
+bs_gun004 =
+bs_gun005 =
+bs_gun006 =
 
-ham = Hammer  
+**Final Tier Models**  
+gun001 = Princess Panoply + Princess Panoply+ (Rathian)  
+gun002 = (Rathalos)  
+gun003 = (Kushala Daora)  
+gun004 = (Nergigante)  
+gun005 = (Xeno'jiiva)  
+gun006 = (Zorah Magdaros)  
+gun007 = (Pink Rathian)  
+gun008 = (Azure Rathalos)  
+gun009 = (Deviljho)  
+
+**Parts**  
+op_gun001 = (Great Jagras)  
+op_gun002 = (Barroth)  
+op_gun003 = (Tobi-Kadachi)  
+op_gun004 = (Anjanath)  
+op_gun005 = (Nergigante)  
+op_gun006 = (Great Girros)  
+op_gun007 = (Legiana)  
+op_gun008 = (Vaal Hazak)  
+op_gun009 = (Rathalos)  
+op_gun010 = (Jyuratodus)  
+op_gun011 = (Xeno'jiiva)  
+op_gun012 = (Bezelgeuse)  
+
+### Hammer
+**ham = Hammer folder**  
+
+**Base Models**  
+bs_ham001 = 
+bs_ham002 = 
+bs_ham003 = 
+bs_ham004 =
+
+**Final Tier Models**  
+ham001 =
+ham001 =
+ham001 =
+ham001 =
+ham001 =
+ham001 =
+
 hbg = Heavy Bowgun  
 hue = Hunting Horn  
 lan = Lance  
