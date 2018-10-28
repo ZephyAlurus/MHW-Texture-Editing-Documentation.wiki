@@ -7,6 +7,7 @@ Looking at all the files in the chunk/nativePC folder can be confusing and hard 
   * [Charge Blade](#charge-blade)
   * [Gunlance](#gunlance)
   * [Hammer](#hammer)
+  * [Heavy Bowgun](#heavy-bowgun)
 <!-- toc -->
 
 ### Types of Files
@@ -305,24 +306,52 @@ op_gun012 = Bazel Buster I/II (Bezelgeuse)
 **ham = Hammer folder**  
 
 **Base Models**  
-bs_ham001 =  
-bs_ham002 =  
-bs_ham003 =  
-bs_ham004 =  
+bs_ham001 = Iron Hammer (Ore)  
+bs_ham002 = Iron Demon (Ore)  
+bs_ham003 = Bone Bludgeon (Bone)  
+bs_ham004 = Bone Spike (Radobaan)  
 
 **Final Tier Models**  
-ham001 = (Kushala Daora)  
-ham002 =  
-ham003 = (Workshop Weapon)  
-ham004 = (Nergigante)  
-ham005 = (Vaal Hazak)  
-ham006 = (Zorah Magdaros)  
-ham007 =   
-ham008 =  
+ham001 = Icesteel Hammer + Daora's Colossus (Kushala Daora)  
+ham002 = Buon Flore + Buona Flora (Pukei-Pukei)  
+ham003 = Jail Hammer + Binder Mace (Workshop Weapon)  
+ham004 = Oblivion's Footfall (Nergigante)  
+ham005 = Pandemonium's Root (Vaal Hazak)  
+ham006 = Magda Floga + Ragefire Magda Floga (Zorah Magdaros)  
+ham007 = Frozen Core + Frozen Core+ + Cocytus (Workshop Weapon)  
+ham008 = Devil's Due + Devil's Crush (Deviljho)  
 
+**Parts** 
+op_ham001 = Kulu Beak I/II/III + Crushing Beak I/II/III (Kulu-Ya-Ku)  
+op_ham002 = Blooming Hammer I/II/III (Pukei-Pukei)  
+op_ham003 = Carapace Siege I/II/III + Barroth Breaker I/II/III (Barroth)  
+op_ham004 = Blazing Hammer I/II + Anja Striker I/II/III (Anjanath)  
+op_ham005 = Nergal Crusher (Nergigante)  
+op_ham006 = Girros Hammer I/II + Malady's Fist I/II/III (Great Girros)  
+op_ham007 = Bone Spike I/II + Baan Strike I/II/III (Radobaan)  
+op_ham008 = Hazak Vlafos (Vaal Hazak)  
+op_ham009 = Diablos Sledge I/II + Diablos Shatterer I/II (Diablos)  
+op_ham010 = Brazenbreak I/II (Uragaan)  
+op_ham011 = Xeno Maph'agarna (Xeno'jiiva)  
 
+### Heavy Bowgun 
+**hbg = Heavy Bowgun folder**
 
-hbg = Heavy Bowgun  
+**Base Models**  
+bs_hbg001 = Iron Assault (Ore)  
+bs_hbg002 = Bone Shooter (Bone)  
+
+**Final Tier Models** 
+hbg001 = Teostra's Artillery + Teostra's Flames (Teostra)  
+hbg002 = Dual Threat (Diablos)  
+hbg003 = Quickcaster + Quickcaster+ + Quickquiver (Kirin)  
+hbg004 =   
+hbg005 =   
+hbg006 =   
+hbg007 =   
+hbg008 =   
+hbg009 =   
+
 hue = Hunting Horn  
 lan = Lance  
 lbg = Light Bowgun  
