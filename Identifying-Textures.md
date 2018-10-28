@@ -6,18 +6,19 @@ Looking at all the files in the chunk/nativePC folder can be confusing and hard 
   * [Bows](#bow)
   * [Charge Blade](#charge-blade)
   * [Gunlance](#gunlance)
-
+  * [Hammer](#hammer)
 <!-- toc -->
 
 ### Types of Files
 
-BML.Tex - Bitmap texture, generally the bulk of what you'll see in game  
-BM.Tex - Bitmap textures that uses semi-transparent material  
-CMM.Tex - Textures that determine what areas can be color customizable  
-NM.Tex - Normal Map Textures, Used to create depth on textures without changing the model  
-EM.Tex - ???  
+BML.Tex - Bitmap texture, generally the bulk of what you'll see in game.  
+BM.Tex - Bitmap textures that uses semi-transparent material.  
+CMM.Tex - Textures that determine what areas can be color customizable.  
+NM.Tex - Normal Map textures, Used to create depth on textures without changing the model.  
+EM.Tex - Emissions map textures, controls the intensity of light emitting from the object.  
 RMT.Tex - ???  
-
+FM.Tex - Fur textures.  
+XM.Tex - Decides how colorful the BM or BML is.  
 
 ## List of Armors  
 
@@ -268,54 +269,58 @@ op_caxe011 = Xeno Ra'atz (Xeno'jiiva)
 **gun = Gunlance folder**  
 
 **Base Models**  
-bs_gun001 = 
-bs_gun002 = 
-bs_gun003 = 
-bs_gun004 =
-bs_gun005 =
-bs_gun006 =
+bs_gun001 = Iron Gunlance (Ore)  
+bs_gun002 = Jyura Buster (Jyuratodus)  
+bs_gun003 = Legiana Cannon (Legiana)   
+bs_gun004 = Bone Gunlance (Bone)  
+bs_gun005 = Glutton Gunlance (Great Jagras)  
+bs_gun006 = Deathfang Gunlance (Great Girros)  
 
 **Final Tier Models**  
 gun001 = Princess Panoply + Princess Panoply+ (Rathian)  
-gun002 = (Rathalos)  
-gun003 = (Kushala Daora)  
-gun004 = (Nergigante)  
-gun005 = (Xeno'jiiva)  
-gun006 = (Zorah Magdaros)  
-gun007 = (Pink Rathian)  
-gun008 = (Azure Rathalos)  
-gun009 = (Deviljho)  
+gun002 = Red Rook (Rathalos)  
+gun003 = Icesteel Gunlance + Daora's Brigia (Kushala Daora)  
+gun004 = Eradication Flame (Nergigante)  
+gun005 = Kadachi Striker + Kadachi Striker+ + Mythic Kadachi Striker (Tobi-Kadachi)  
+gun006 = Magda Lahat + Earthshaker Magda Lahat (Zorah Magdaros)  
+gun007 = Rose Burst + Royal Burst (Pink Rathian)  
+gun008 = Blue Rook + Blue Chariot (Azure Rathalos)  
+gun009 = Ravenous Gunlance + Insatiable Gunlance (Deviljho)  
 
 **Parts**  
-op_gun001 = (Great Jagras)  
-op_gun002 = (Barroth)  
-op_gun003 = (Tobi-Kadachi)  
-op_gun004 = (Anjanath)  
-op_gun005 = (Nergigante)  
-op_gun006 = (Great Girros)  
-op_gun007 = (Legiana)  
-op_gun008 = (Vaal Hazak)  
-op_gun009 = (Rathalos)  
-op_gun010 = (Jyuratodus)  
-op_gun011 = (Xeno'jiiva)  
-op_gun012 = (Bezelgeuse)  
+op_gun001 = Jagras Gunlance I/II/III + Glutton Gunlance I/II/III (Great Jagras)  
+op_gun002 = Carapace Cannon I/II/III + Barroth Blaster I/II/III (Barroth)  
+op_gun003 = Pulsar Gunlance I/II/III (Tobi-Kadachi)  
+op_gun004 = Blazing Gunlance I/II + Anja Cannon I/II/III (Anjanath)  
+op_gun005 = Nergal Ram (Nergigante)  
+op_gun006 = Girros Gunlance I/II + Deathfang Gunlance I/II/III (Great Girros)  
+op_gun007 = Glacial Gunlance I/II + Legiana Cannon I/II (Legiana)  
+op_gun008 = Hazak Spysa I/II (Vaal Hazak)  
+op_gun009 = Rath Gunlance I/II (Rathalos)  
+op_gun010 = Madness Gunlance I/II/III + Jyura Buster I/II/III (Jyuratodus)  
+op_gun011 = Xeno Hemta (Xeno'jiiva)  
+op_gun012 = Bazel Buster I/II (Bezelgeuse)  
 
 ### Hammer
 **ham = Hammer folder**  
 
 **Base Models**  
-bs_ham001 = 
-bs_ham002 = 
-bs_ham003 = 
-bs_ham004 =
+bs_ham001 =  
+bs_ham002 =  
+bs_ham003 =  
+bs_ham004 =  
 
 **Final Tier Models**  
-ham001 =
-ham001 =
-ham001 =
-ham001 =
-ham001 =
-ham001 =
+ham001 = (Kushala Daora)  
+ham002 =  
+ham003 = (Workshop Weapon)  
+ham004 = (Nergigante)  
+ham005 = (Vaal Hazak)  
+ham006 = (Zorah Magdaros)  
+ham007 =   
+ham008 =  
+
+
 
 hbg = Heavy Bowgun  
 hue = Hunting Horn  
