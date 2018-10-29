@@ -439,6 +439,18 @@ op_lan011 = Xeno Zauta (Xeno'jiiva)
 ### Light Bowgun
 **lbg = Light Bowgun folder**
  
+**Base Models**
+bs_lbg001 = Chain Blitz (Ore)  
+bs_lbg002 = Hunter's RIfle (Bone)  
+
+**Final Tier Models** 
+lbg001 = 
+lbg001 = 
+lbg001 = 
+lbg001 = 
+lbg001 = 
+lbg001 = 
+
 mus = Insect Glaive's Kinsect  
 one = Sword and Shield  
 rod = Insect Glaive  
