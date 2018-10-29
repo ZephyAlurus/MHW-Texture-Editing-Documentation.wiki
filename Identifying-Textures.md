@@ -1,13 +1,16 @@
 Looking at all the files in the chunk/nativePC folder can be confusing and hard to figure out what file is what in the start. These lists and resources are here for you to find the armor, monster, or weapon files you need to find to make your Monster Hunter World mod.
 
 - [List of Armor Ids](#list-of-armors)
-- [List of Monster Ids](#list-of-monsters)  
+- [List of Monster Ids](#list-of-monsters)
 - [List of Weapon Ids](#list-of-weapons)
   * [Bows](#bow)
   * [Charge Blade](#charge-blade)
   * [Gunlance](#gunlance)
   * [Hammer](#hammer)
   * [Heavy Bowgun](#heavy-bowgun)
+  * [Hunting Horn](#hunting-horn)
+  * [Lance](#lance)
+  * [Light Bowgun](#light-bowgun)
 <!-- toc -->
 
 ### Types of Files
@@ -240,7 +243,7 @@ op_bow011 = Blazing Bow I/II + Anja Arch I/II/III (Anjanath)
 **Base Models**  
 bs_caxe001 = Proto Commission Axe (Ore)  
 bs_caxe002 = Jyura Depth (Ore II)  
-bs_caxe003 = Bone Strongarm (Bone + Dragonbone)  
+bs_caxe003 = Bone Strongarm (Bone)  
 bs_caxe004 = Jagras Strongarm + Girros Strongarm (Bone II)  
 
 **Final Tier Models**  
@@ -271,11 +274,11 @@ op_caxe011 = Xeno Ra'atz (Xeno'jiiva)
 
 **Base Models**  
 bs_gun001 = Iron Gunlance (Ore)  
-bs_gun002 = Jyura Buster (Jyuratodus)  
-bs_gun003 = Legiana Cannon (Legiana)   
+bs_gun002 = Jyura Buster (Ore II)  
+bs_gun003 = Legiana Cannon (Ore III)   
 bs_gun004 = Bone Gunlance (Bone)  
-bs_gun005 = Glutton Gunlance (Great Jagras)  
-bs_gun006 = Deathfang Gunlance (Great Girros)  
+bs_gun005 = Glutton Gunlance (Bone II)  
+bs_gun006 = Deathfang Gunlance (Bone III)  
 
 **Final Tier Models**  
 gun001 = Princess Panoply + Princess Panoply+ (Rathian)  
@@ -307,9 +310,9 @@ op_gun012 = Bazel Buster I/II (Bezelgeuse)
 
 **Base Models**  
 bs_ham001 = Iron Hammer (Ore)  
-bs_ham002 = Iron Demon (Ore)  
+bs_ham002 = Iron Demon (Ore II)  
 bs_ham003 = Bone Bludgeon (Bone)  
-bs_ham004 = Bone Spike (Radobaan)  
+bs_ham004 = Bone Spike (Bone II)  
 
 **Final Tier Models**  
 ham001 = Icesteel Hammer + Daora's Colossus (Kushala Daora)  
@@ -345,16 +348,97 @@ bs_hbg002 = Bone Shooter (Bone)
 hbg001 = Teostra's Artillery + Teostra's Flames (Teostra)  
 hbg002 = Dual Threat (Diablos)  
 hbg003 = Quickcaster + Quickcaster+ + Quickquiver (Kirin)  
-hbg004 =   
-hbg005 =   
-hbg006 =   
-hbg007 =   
-hbg008 =   
-hbg009 =   
+hbg004 = Destruction's Fusillade (Deviljho)  
+hbg005 = Flammenkanone + Gnashing Flammenkanone (Anjanath)  
+hbg006 = Shattercryst + Shattercryst+ + Legia Shattercryst (Legiana)  
+hbg007 = Nero's Blazooka + Griffon Blazooka (Black Diablos)  
+hbg008 = Gluttonous Fangcannon (Great Jagras)  
+hbg009 = Gluttonous Cannon + Dark Devourer (Deviljho)  
 
-hue = Hunting Horn  
-lan = Lance  
-lbg = Light Bowgun  
+**Parts** 
+op_hbg001 = Nergal Roar (Nergigante)  
+op_hbg002 = Xeno Jiiqa (Xeno'jiiva)  
+op_hbg003 = Jagras Assault I/II/III + Jagras Cannon I/II (Great Jagras)  
+op_hbg004 = Gama Cannon I/II (Dodogama)  
+op_hbg005 = Luminous Assault I/II + Arma Destroyer I/II/III (Tzitzi-Ya-Ku)  
+op_hbg006 = Diablos Shooter I/II (Diablos)  
+op_hbg007 = Blooming Shooter I/II/III + Datura Blaster I/II/III (Pukei-Pukei)  
+op_hbg008 = Spiked Shooter I/II + Baan Roar I/II/III (Radobaan)  
+op_hbg009 = Pulsar Shooter I/II/III + Kadachi Lion I/II/III (Tobi-Kadachi)  
+op_hbg010 = Blazing Assault I/II (Anjanath)  
+op_hbg011 = Magda Gemitus I/II (Zorah Magdaros)  
+
+### Hunting Horn 
+**hue = Hunting Horn folder**
+
+**Base Models**  
+bs_hue001 = Metal Bagpipe (Ore)  
+bs_hue002 = Thunder Drum (Ore II)  
+bs_hue003 = Bone Horn (Bone)  
+bs_hue004 = Anja Barone (Bone II)  
+
+**Final Tier Models** 
+hue001 = Teostra's Tiple + Teostra's Orphée (Teostra)  
+hue002 = Valkyrie Chordmaker + Queen Chordmaker (Rathian)  
+hue003 = Glass Royale + Glass Royale+ + Queen Vespoid Horn (Vespoid)  
+hue004 = Desolation's Overture (Nergigante)  
+hue005 = Sectored + Legia Sectored (Legiana)  
+hue006 = Rookslayer Drum + Bazelraid Rookslayer (Bazelgeuse)  
+hue007 = Coral Chordmaker + Royal Chordmaker (Pink Rathian)  
+hue008 = Devil's Maestro + Deep Vero (Deviljho)  
+
+**Parts** 
+op_hue001 = Nergal Groove (Nergigante)  
+op_hue002 = Xeno Manasheena (Xeno'jiiva)  
+op_hue003 = Kulu Dala I/II/III + Dancing Davul I/II/III (Kulu-Ya-Ku)  
+op_hue004 = Glacial Bagpipe I/II (Legiana)  
+op_hue005 = Blooming Horn I/II/III + Datura Horn I/II/III (Pukei-Pukei)  
+op_hue006 = Gama Horn I/II (Dodogama)  
+op_hue007 = Lumu Horn I/II + Lumu Barone I/II/III (Paolumu)  
+op_hue008 = Blazing Horn I/II + Anja Barone I/II/III (Anjanath)  
+op_hue009 = Sonic Horn I/II/III (Vespoid)  
+op_hue010 = Spiked Horn I/II + Baan Horn I/II/III (Radobaan)  
+op_hue011 = Thundercry Horn + Thunderbolt Horn I/II (Kirin)  
+op_hue012 = Rookslayer Drum + Bazelraid Rookslayer (Bazelgeuse)  
+
+### Lance 
+**lan = Lance folder** 
+
+**Base Models** 
+bs_lan001 = Iron Lance (Ore)  
+bs_lan002 = Kulu Hasta (Ore II)  
+bs_lan003 = Chrome Lance (Ore III)  
+bs_lan004 = Bone Lance (Bone)  
+bs_lan005 = Water Spike (Bone II)  
+bs_lan006 = Dark Stinger (Bone III)  
+  
+**Final Tier Models** 
+lan001 = Red Tail (Rathalos)  
+lan002 = Icesteel Spear + Daora's Fang (Kushala Daora)  
+lan003 = Thunderpike + Thunderspear + Thunderpiercer (Kirin)  
+lan004 = Perdition's Hand (Nergigante)  
+lan005 = Love's Sorrow (Vaal Hazak)  
+lan006 = Rookslayer Lance + Bazel Myniad Rookslayer (Bazelgeuse)  
+lan007 = Babel Spear + Elder Babel Spear (Workshop Weapon)  
+lan008 = Blue Tail + Blue Prominence (Azure Rathalos)  
+lan009 = Grief Lance + Fiendish Tower (Deviljho)  
+
+**Parts** 
+op_lan001 = Kulu Lance I/II/III + Kulu Hasta I/II/III (Kulu-Ya-Ku)  
+op_lan002 = Blooming Lance I/II/III + Datura Pike I/II/III (Pukei-Pukei)  
+op_lan003 = Carapace Lance I/II/III + Barroth Stinger I/II/III (Barroth)  
+op_lan004 = Nergal Impaler (Nergigante)  
+op_lan005 = Taurus Lance I/II + Dark Stinger I/II/III (Hornetaur)  
+op_lan006 = Glacial Lance I/II + Legiana Halbred I/II (Legiana)  
+op_lan007 = Garon Lance I/II + Garon Dhara I/II (Odogaron)
+op_lan008 = Hazak Wächter (Vaal Hazak)  
+op_lan009 = Flame Lance I/II (Rathalos)  
+op_lan010 = Gama Pilebunker I/II (Dodogama)  
+op_lan011 = Xeno Zauta (Xeno'jiiva)  
+
+### Light Bowgun
+**lbg = Light Bowgun folder**
+ 
 mus = Insect Glaive's Kinsect  
 one = Sword and Shield  
 rod = Insect Glaive  
