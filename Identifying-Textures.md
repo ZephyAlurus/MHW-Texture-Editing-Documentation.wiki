@@ -11,6 +11,9 @@ Looking at all the files in the chunk/nativePC folder can be confusing and hard 
   * [Hunting Horn](#hunting-horn)
   * [Lance](#lance)
   * [Light Bowgun](#light-bowgun)
+  * [Insect Glaive](#insect-glaive)
+  * [Kinsect](#kinsect)
+  * [Sword and Shield](#sword-and-shield)
 <!-- toc -->
 
 ### Types of Files
@@ -444,16 +447,95 @@ bs_lbg001 = Chain Blitz (Ore)
 bs_lbg002 = Hunter's RIfle (Bone)  
 
 **Final Tier Models** 
-lbg001 = 
-lbg001 = 
-lbg001 = 
-lbg001 = 
-lbg001 = 
-lbg001 = 
+lbg001 = Onigashima + Dai-Onigashima (Workshop Weapon)  
+lbg002 = Mythical Horn + Mythical Horn+ + Mythical Three-Horn (Kirin)  
+lbg003 = Icesteel Wasp + Daora's Hornet (Kushala Daora)  
+lbg004 = Catalysm's Trigger (Nergigante)  
+lbg005 = Gulgoleth's Wail (Vaal Hazak)  
+lbg006 = Fate's Ember + Karma (Odogaron)  
+lbg007 = Cross Bowgun + Great Bowgun (Workshop Weapon)  
+lbg008 = Devil's Grin + Devil's Madness (Deviljho)
 
-mus = Insect Glaive's Kinsect  
-one = Sword and Shield  
-rod = Insect Glaive  
+**Parts** 
+op_lbg001 = Nergal Spitter (Nergigante)   
+op_lbg002 = Hazak Ereipia (Vaal Hazak)   
+op_lbg003 = Xeno Neqiina (Xeno'jiiva)  
+op_lbg004 = Lumu Blitz I/II + Lumu Typoon I/II/III (Paolumu)  
+op_lbg005 = Jagras Blitz I/II/III + Jagras Fire I/II/III (Great Jagras)  
+op_lbg006 = Garon Rifle I/II (Odogaron)  
+op_lbg007 = Flame Blitz I/II + Rathbuster I/II (Rathalos)  
+op_lbg008 = Madness Rifle I/II/III + Jyura Bullet I/II/III (Jyuratodus)  
+op_lbg009 = Lava Bullet I/II (Lavasioth)  
+op_lbg010 = Carapace Rifle I/II/III + Barroth Shot I/II/III (Barroth)  
+op_lbg011 = Blazing Rifle I/II + Anja Buster I/II/III (Anjanath)  
+op_lbg012 = Bazel Typhoon I/II (Bazelgeuse)  
+
+### Insect Glaive
+**rod = Insect Glaive folder**
+
+**Base Models**  
+bs_rod001 = Iron Blade (Ore)  
+bs_rod002 = Destoryer Bo (Ore II)  
+bs_rod003 = Bone Rod (Bone)  
+bs_rod004 = Water Glaive (Bone II)  
+
+**Final Tier Models** 
+rod001 = Indigo Flash + Azure Bolt + Verdant Levin (Kirin)  
+rod002 = Daora's Entom + Daora's Tethidine (Kushala Daora)  
+rod003 = Rathmaul + Firedance Rathmaul (Rathalos)  
+rod004 = Catastrophe's Light (Nergigante)  
+rod006 = Flammenkaefer + Flammenkaefer+ + Gnashing Flammenkaefer (Anjanath)  
+rod007 = Temptation's Trident + Vice (Odogaron)  
+rod008 = Bad Wing + Grunge Storm (Deviljho)  
+
+**Parts** 
+op_rod001 = Kulu Blade I/II/III + Ya-Ku Wrath I/II/III (Kulu-Ya-Ku)  
+op_rod002 = Blooming Glaive I/II/III + Datura Blade I/II/III (Pukei-Pukei)  
+op_rod003 = Pulsar Rod I/II/III + Kadachi Pillar I/II/III (Tobi-Kadachi)  
+op_rod004 = Nergal Reaper (Nergigante)  
+op_rod005 = Luminious Blade I/II + Destoryer Bo I/II/III (Tzitzi-Ya-Ku)  
+op_rod006 = Garon Rod I/II (Odorgaron)  
+op_rod007 = Hazak Entoma I/II (Vaal Hazak)  
+op_rod008 = Flame Glaive I/II (Rathalos)  
+op_rod009 = Diablos Rod I/II + Tyrannis Glaive I/II (Diablos)  
+op_rod010 = Gama Cane I/II (Dodogama)  
+op_rod011 = Xeno Shmaena (Xeno'jiiva)  
+
+### Kinsect
+**mus = Insect Glaive's Kinsect folder**
+
+mus001 = Culldrone  
+mus003 = Alucanid  
+mus004 = Monarch Alucanid  
+mus005 = Empresswing  
+mus006 = Rigiprayne  
+mus007 = Cancadaman  
+mus008 = Fiddlebrix  
+mus009 = Windchopper  
+mus010 = Grancathar  
+mus011 = Pseudocath  
+mus012 = Mauldrone  
+mus014 = Foebeetle  
+mus015 = Carnage Beetle  
+mus016 = Bonnetfille  
+mus017 = Ladytarge  
+mus018 = Ladypavise  
+mus019 = Arkmaiden  
+mus020 = Gullshad  
+mus021 = Bullshroud  
+mus022 = Whispervesp  
+
+### Sword and Shield
+**one = Sword and Shield folder**
+
+**Base Models**  
+bs_one001 = Hunter's Knife (Ore)  
+bs_one002 = Rogue Wave (Ore II)  
+bs_one003 = Lumu Tabar (Ore III)  
+bs_one004 = Bone Kukri (Bone)  
+bs_one005 = Grand Barong (Bone II)
+bs_one006 = Baan Claw (Bone III)
+  
 saxe = Switch Axe  
 sou = Dual Blades  
 swo = Long Sword  
