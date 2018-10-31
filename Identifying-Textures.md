@@ -130,7 +130,7 @@ pl064_0000 = Wiggler Head α
 pl065_0000 = Kulu-Ya-Ku Head α  
 pl066_0000 = Bushi "Sabi" (Layered)  
 pl066_0010 = Bushi "Homura" (Layered)  
-pl067_0000 = Samurai (Layered) 
+pl067_0000 = Samurai (Layered)  
 pl071_0000 = Dante α  
 pl074_0000 = Blossom α  
 pl075_0000 = Diver α  
@@ -603,8 +603,13 @@ op_saxe012 = Bazel Raider I/II (Bazelgeuse)
 ### Dual Blades
 **sou = Dual Blades folder**
 
-**Base Models**  
-
+**Base Models**
+bs_sou001 = Matched Slicers (Ore)  
+bs_sou002 = Dual Destroyers (Ore II)     
+bs_sou003 = Freeze Chain (Ore III)  
+bs_sou004 =   
+bs_sou005 =
+bs_sou006 =
 
 swo = Long Sword  
 two = Great Sword
