@@ -607,9 +607,33 @@ op_saxe012 = Bazel Raider I/II (Bazelgeuse)
 bs_sou001 = Matched Slicers (Ore)  
 bs_sou002 = Dual Destroyers (Ore II)     
 bs_sou003 = Freeze Chain (Ore III)  
-bs_sou004 =   
-bs_sou005 =
-bs_sou006 =
+bs_sou004 = Anja Cyclone (Bone)  
+bs_sou005 = Bone Hatchets (Bone II)  
+bs_sou006 = Diablos Clubs (Bone III)  
+
+**Final Tier Models**  
+sou001 = Twin Nails + Fire and Ice (Workshop Weapon)  
+sou002 = Kirin Bolts + Kirin Bolts+ + Monarch (Kirin)  
+sou003 = Sworn Rapiers + Sword Rapiers+ + Holy Sabers (Workshop Weapon)  
+sou004 = Decimation Claws (Nergigante)  
+sou005 = Blood-drinker Chainblade + Sin (Odogaron)  
+sou006 = Rookslayer Handaxes + Bazelhawk Rookslayer (Bazelgeuse)  
+sou007 = Enduring Schism (Dragonbone)  
+sou008 = Wrath & Rancor + Wrathful Predation (Deviljho)  
+
+**Parts**  
+op_sou001 = Rending Beaks I/II/III + Arcanaria I/II/III (Kulu-Ya-Ku)  
+op_sou002 = Madness Pangas I/II/III + Jyura Hatchets I/II/III (Jyuratodus)  
+op_sou003 = Pulsar Hatchets I/II/III + Kadachi Claws I/II/III (Tobi-Kadachi)  
+op_sou004 = Blazing Hatchets I/II + Anja Cyclone I/II/III (Anjanath)  
+op_sou005 = Nergal Gouge (Nergigante)  
+op_sou006 = Taurus Pangas I/II + Dark Ripper I/II/III (Hornetaur)  
+op_sou007 = Luminous Daggers I/II + Dual Destroyers I/II/III (Tzitzi-Ya-Ku)  
+op_sou008 = Garon Hatchets I/II (Odogaron)  
+op_sou009 = Diablos Hatchet I/II + Diablos Clubs I/II (Diablos)  
+op_sou010 = Lava Cyclone I/II (Lavasioth)
+op_sou011 = Xeno Raqs (Xeno'jiiva)  
+op_sou012 = Magda Ungulae I/II (Zorah Magdaros)  
 
 swo = Long Sword  
 two = Great Sword
