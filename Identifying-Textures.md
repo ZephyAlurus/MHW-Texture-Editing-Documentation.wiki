@@ -15,6 +15,7 @@ Looking at all the files in the chunk/nativePC folder can be confusing and hard 
   * [Kinsect](#kinsect)
   * [Sword and Shield](#sword-and-shield)
   * [Switch Axe](#switch-axe)
+  * [Dual Blades](#dual-blades)
 <!-- toc -->
 
 ### Types of Files
@@ -262,6 +263,7 @@ caxe005 = Hate's Undying Flame + Odium (Odogaron)
 caxe006 = Magda Manus + Avenging Magda Manus (Zorah Magdaros)  
 caxe007 = Dear Hecatel + Dear Hecatelia (Pink Rathian)  
 caxe008 = Tyrant's Charge Blade + Oppressor's Charge Blade (Deviljho)  
+caxe009 = Dante's Devil Sword (Dante)  
 
 **Parts**  
 op_caxe001 = Jagras Strongarm I/II/III + Jagras Escudo I/II/III (Great Jagras)  
@@ -585,9 +587,25 @@ saxe007 = Axe of Thanatos + Axe of Demons (Black Diablos)
 saxe008 = Tyrannos + Terror Tyrannos (Deviljho)  
 
 **Parts**  
+op_saxe001 = Jagras Axe I/II/III + Jagras Raider I/II/III (Great Jagras)  
+op_saxe002 = Madness Axe I/II/III + Jyura Drought I/II/III (Jyuratodus)  
+op_saxe003 = Carapace Axe I/II/III + Barroth Grinder I/II/III (Barroth)  
+op_saxe004 = Nergal Gash (Nergigante)  
+op_saxe005 = Lumu Axe I/II + Lumu Smasher I/II/III (Paolumu)  
+op_saxe006 = Glacial Axe I/II (Legiana)  
+op_saxe007 = Hazak Demios I/II (Vaal Hazak)  
+op_saxe008 = Rathalos Axe I/II + Rathbringer Axe I/II (Rathalos)  
+op_saxe009 = Diablos Axe I/II (Diablos)  
+op_saxe010 = Motor Chopper I/II (Uragaan)  
+op_saxe011 = Xeno Martshu (Xeno'jiiva)  
+op_saxe012 = Bazel Raider I/II (Bazelgeuse)  
+
+### Dual Blades
+**sou = Dual Blades folder**
+
+**Base Models**  
 
 
-sou = Dual Blades  
 swo = Long Sword  
 two = Great Sword
 
