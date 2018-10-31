@@ -16,6 +16,8 @@ Looking at all the files in the chunk/nativePC folder can be confusing and hard 
   * [Sword and Shield](#sword-and-shield)
   * [Switch Axe](#switch-axe)
   * [Dual Blades](#dual-blades)
+  * [Long Sword](#long-sword)
+  * [Great Sword](#great-sword)
 <!-- toc -->
 
 ### Types of Files
@@ -603,7 +605,7 @@ op_saxe012 = Bazel Raider I/II (Bazelgeuse)
 ### Dual Blades
 **sou = Dual Blades folder**
 
-**Base Models**
+**Base Models**  
 bs_sou001 = Matched Slicers (Ore)  
 bs_sou002 = Dual Destroyers (Ore II)     
 bs_sou003 = Freeze Chain (Ore III)  
@@ -635,7 +637,76 @@ op_sou010 = Lava Cyclone I/II (Lavasioth)
 op_sou011 = Xeno Raqs (Xeno'jiiva)  
 op_sou012 = Magda Ungulae I/II (Zorah Magdaros)  
 
-swo = Long Sword  
-two = Great Sword
+### Long Sword
+**swo = Long Sword folder**
+
+**Base Models**  
+bs_swo001 = Iron Katana (Ore)  
+bs_swo002 = Last Dance (Ore II)  
+bs_swo003 = Dazzling Flash (Ore III)  
+bs_swo004 = Bone Shotel (Bone)  
+bs_swo005 = Dark Scimitar (Bone II)  
+bs_swo006 = Bone Reaper (Bone III)  
+
+**Final Tier Models**  
+swo001 = Supremacy Blade + Divine Slasher (Workshop Weapon)  
+swo002 = Imperial Slasher + Imperial Shimmer (Teostra)  
+swo003 = Wyvern Blade "Fall" + Wyvern Blade "Blood" (Rathalos)  
+swo004 = Extermination's Edge (Nergigante)  
+swo005 = Stealer + Legia Stealer (Legiana)  
+swo006 = Rookslayer Long Sword + Bazel Varga Rookslayer (Bazelgeuse)  
+swo007 = Wyvern Blade "Leaf" + Wyvern Blade "Verde" + Wyvern Blade "Holly" (Rathian)  
+swo008 = Wyvern Blade "Azure" + Wyvern Blade "Indigo" (Azure Rathalos)  
+swo009 = Reaver "Cruelty" + Reaver "Calamity" (Deviljho)  
+
+**Parts**  
+op_swo001 = First Dance I/II/III + Last Dance I/II/III (Kulu-Ya-Ku)  
+op_swo002 = Jyura Shotel I/II/III + Dipterus I/II/III (Jyuratodus)  
+op_swo003 = Pulsar Shotel I/II/III + Kadachi Fang I/II/III (Tobi-Kadachi)  
+op_swo004 = Blazing Shotel I/II + Anja Scimitar I/II/III (Anjanath)  
+op_swo005 = Nergal Reaver (Nergigante)  
+op_swo006 = Dark Shotel I/II + Dark Scimitar I/II/III (Hornetaur)  
+op_swo007 = Flickering Glow I/II + Dazzling Flash I/II/III (Tzitzi-Ya-Ku)  
+op_swo008 = Glacial Shotel I/II (Legiana)  
+op_swo009 = Hazak Grosser I/II (Vaal Hazak)  
+op_swo010 = Brazenridge I/II (Uragaan)  
+op_swo011 = Xeno Cipher (Xeno'jiiva)  
+op_swo011 = Magda Facultas I/II (Zorah Magdaros)  
+
+### Great Sword
+**two = Great Sword folder**
+
+**Base Models**  
+bs_two001 = 
+bs_two002 =
+bs_two003 =
+bs_two004 =
+
+**Final Tier Models**  
+two001 =
+two002 =
+two003 =
+two004 =
+two005 =
+two006 =
+two007 =
+two008 =
+two009 =
+two010 =
+two011 =
+
+**Parts**  
+op_two001 =
+op_two002 =
+op_two003 =
+op_two004 =
+op_two005 =
+op_two006 =
+op_two007 =
+op_two008 =
+op_two009 =
+op_two010 =
+op_two011 =
+
 
 _Credit to 6M6D6 and ZephyAlurus_
