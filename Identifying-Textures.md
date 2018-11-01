@@ -433,6 +433,7 @@ lan006 = Rookslayer Lance + Bazel Myniad Rookslayer (Bazelgeuse)
 lan007 = Babel Spear + Elder Babel Spear (Workshop Weapon)  
 lan008 = Blue Tail + Blue Prominence (Azure Rathalos)  
 lan009 = Grief Lance + Fiendish Tower (Deviljho)  
+lan018 = Shooting Star Lance + Sapphire Star Lance (Workshop Weapon)  
 
 **Parts**  
 op_lan001 = Kulu Lance I/II/III + Kulu Hasta I/II/III (Kulu-Ya-Ku)  
