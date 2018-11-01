@@ -623,6 +623,7 @@ sou005 = Blood-drinker Chainblade + Sin (Odogaron)
 sou006 = Rookslayer Handaxes + Bazelhawk Rookslayer (Bazelgeuse)  
 sou007 = Enduring Schism (Dragonbone)  
 sou008 = Wrath & Rancor + Wrathful Predation (Deviljho)  
+sou017 = Downy Crake Brooms + Downy Crake Love (Workshop Weapon)  
 
 **Parts**  
 op_sou001 = Rending Beaks I/II/III + Arcanaria I/II/III (Kulu-Ya-Ku)  
