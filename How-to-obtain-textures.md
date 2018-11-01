@@ -28,4 +28,9 @@ Extract WorldChunkTool.exe into the chunk folder of your main directory of Monst
 
 ![](https://cdn.discordapp.com/attachments/500939877551177730/502023510244196352/unknown.png)
 
-After you have extracted everything out of the .bin files, you should have chunk0, chunk1, etc folders. In those folders are files for almost if not, everything in the game. The textures you want will be in the chunk folders. Remember that you will need to put the files into nativePC in the same directory order as the chunk folders to get it to work.
+After you have extracted everything out of the .bin files, you should have chunk0, chunk1, etc folders. In those folders are files for almost if not, everything in the game. The textures you want will be in the chunk folders. Remember that you will need to put the files into nativePC in the same directory order as the chunk folders to get it to work.  
+
+Chunk0 & 1 = Base game  
+Chunk2 = Title Update 1 (Deviljho)  
+Chunk3 = Title Update 2 (Autumn Harvest)  
+Chunk4 = Title Update 3 (Kulve Taroth)  
