@@ -7,7 +7,7 @@ First, you'll need a .tex converter to convert files to .dds. A good converter i
 
 After downloading, put MHWTexConverter_by_Jodo.exe in a folder of your choice. It is recommended to be put in a place that is easily accessible and not your MHW directory. This where you generally want to keep all your files you have edited or plan on editing so keeping it away from the MHW directory will make it easier to organize. In addition MHW may be on an SSD and putting editing files in an SSD may not be the best usage of your SSD's space. 
 
-![](https://cdn.discordapp.com/attachments/500939877551177730/507446530547122186/unknown.png)
+[![](https://cdn.discordapp.com/attachments/500939877551177730/507446530547122186/unknown.png)](https://cdn.discordapp.com/attachments/500939877551177730/507446530547122186/unknown.png)
 
 In this example, we want to edit Kulve Taroth α helm. First drag the helm texture file, f_helm049_0000_BML.tex to MHWTexConverter_by_Jodo.exe. The converter will create a copy of the file and change it to .dds and be placed in the same folder. The original .tex file will not be changed and the new file DXT1_f_helm049_0000.BML.dds is the file you want to open to edit the textures. 
 
