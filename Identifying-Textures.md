@@ -29,7 +29,7 @@ NM.Tex - Normal Map textures, Used to create depth on textures without changing 
 EM.Tex - Emissions map textures, controls the intensity of light emitting from the object.  
 RMT.Tex - ???  
 FM.Tex - Fur textures.  
-XM.Tex - Decides how colorful the BM or BML is.  
+XM.Tex - Specular Map, reflections of a texture.  
 
 ## List of Armors  
 
@@ -677,36 +677,37 @@ op_swo011 = Magda Facultas I/II (Zorah Magdaros)
 **two = Great Sword folder**
 
 **Base Models**  
-bs_two001 = 
-bs_two002 =
-bs_two003 =
-bs_two004 =
+bs_two001 = Frost Blaze (Ore)  
+bs_two002 = Buster Sword (Ore II)  
+bs_two003 = Nergal Judicator (Ore III)  
+bs_two004 = Water Golem (Bone)  
+bs_two005 = Bone Blade (Bone II)  
+bs_two006 = Giant Jawblade (Bone III)  
 
 **Final Tier Models**  
-two001 =
-two002 =
-two003 =
-two004 =
-two005 =
-two006 =
-two007 =
-two008 =
-two009 =
-two010 =
-two011 =
+two001 = Icesteel Edge + Daora's Decimator (Kushala Daora)  
+two002 = Thundersword + Kirin Thundersword + King Thundersword (Kirin)  
+two003 = Red Wing (Rathalos)  
+two004 = Purgation's Atrocity (Nergigante)  
+two005 = Flammenzahn + Flammenzahn+ + Gnashing Flammenzahn (Anjanath)  
+two006 = Leviathan's Fury (Vaal Hazak)  
+two007 = Wyvern Jawblade + Great Wyvern Jawblade (Workshop Weapon)
+two008 = Blue Wing + Rathalos Glinsword (Blue Rathalos)  
+two009 = Berserker Sword + Anguish (Deviljho)  
+two010 = Wyvern Ignition "Steel" + Wyvern Ignition "Impact" (Wyvern Ignition)  
 
 **Parts**  
-op_two001 =
-op_two002 =
-op_two003 =
-op_two004 =
-op_two005 =
-op_two006 =
-op_two007 =
-op_two008 =
-op_two009 =
-op_two010 =
-op_two011 =
+op_two001 = Flame Blade I/II (Rathalos)  
+op_two002 = Blooming Blade I/II/III + Datura Blaze I/II/III (Pukei-Pukei)  
+op_two003 = Jagras Blade I/II/III + Jagras Hacker I/II/III (Great Jagras)  
+op_two004 = Carapace Buster I/II/III + Barroth Shredder I/II/III (Barroth)  
+op_two005 = Nergal Judicator (Nergigante)  
+op_two006 = Girros Blade I/II + Malady's Kiss I/II/III (Great Girros)  
+op_two007 = Spiked Blade I/II + Radobaan Slab I/II/III (Radobaan)  
+op_two008 = Hazak Kys (Vaal Hazak)  
+op_two009 = Lava Blaze I/II (Lavasioth)  
+op_two010 = Xeno Maliq (Xeno'jiiva)  
+op_two012 = Magda Potestas I/II (Zorah Magdaros)  
 
 
 _Credit to 6M6D6 and ZephyAlurus_
