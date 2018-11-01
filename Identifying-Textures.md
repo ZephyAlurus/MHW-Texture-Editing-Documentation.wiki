@@ -215,6 +215,7 @@ _Credit to MHVuze_
 **wp = weapons folder**
 
 ### Bow
+![](https://cdn.discordapp.com/attachments/500939877551177730/507390946854436924/unknown.png)
 **bow = Bow folder**
 
 **Base Models**  
@@ -250,6 +251,7 @@ op_bow010 = Pulsar Bow I/II/III (Tobi-Kadachi)
 op_bow011 = Blazing Bow I/II + Anja Arch I/II/III (Anjanath)  
 
 ### Charge Blade  
+![](https://cdn.discordapp.com/attachments/500939877551177730/507390634567663626/unknown.png)
 **caxe = Charge Blade folder**
 
 **Base Models**  
@@ -285,6 +287,7 @@ op_caxe010 = Gama Silt I/II (Dodogama)
 op_caxe011 = Xeno Ra'atz (Xeno'jiiva)
 
 ### Gunlance
+![](https://cdn.discordapp.com/attachments/500939877551177730/507390288449503243/unknown.png)
 **gun = Gunlance folder**  
 
 **Base Models**  
@@ -323,6 +326,7 @@ op_gun011 = Xeno Hemta (Xeno'jiiva)
 op_gun012 = Bazel Buster I/II (Bezelgeuse)  
 
 ### Hammer
+![](https://cdn.discordapp.com/attachments/500939877551177730/507389963516772353/unknown.png)
 **ham = Hammer folder**  
 
 **Base Models**  
@@ -357,6 +361,7 @@ op_ham010 = Brazenbreak I/II (Uragaan)
 op_ham011 = Xeno Maph'agarna (Xeno'jiiva)  
 
 ### Heavy Bowgun 
+![](https://cdn.discordapp.com/attachments/500939877551177730/507389620237893632/unknown.png)
 **hbg = Heavy Bowgun folder**
 
 **Base Models**  
@@ -390,6 +395,7 @@ op_hbg010 = Blazing Assault I/II (Anjanath)
 op_hbg011 = Magda Gemitus I/II (Zorah Magdaros)  
 
 ### Hunting Horn 
+![](https://cdn.discordapp.com/attachments/500939877551177730/507388755506757643/unknown.png)
 **hue = Hunting Horn folder**
 
 **Base Models**  
@@ -425,6 +431,7 @@ op_hue011 = Thundercry Horn + Thunderbolt Horn I/II (Kirin)
 op_hue012 = Rookslayer Drum + Bazelraid Rookslayer (Bazelgeuse)  
 
 ### Lance 
+![](https://cdn.discordapp.com/attachments/500939877551177730/507388381257531392/unknown.png)
 **lan = Lance folder** 
 
 **Base Models**  
@@ -463,6 +470,7 @@ op_lan010 = Gama Pilebunker I/II (Dodogama)
 op_lan011 = Xeno Zauta (Xeno'jiiva)  
 
 ### Light Bowgun
+![](https://cdn.discordapp.com/attachments/500939877551177730/507386503463305226/unknown.png)
 **lbg = Light Bowgun folder**
  
 **Base Models**  
@@ -496,6 +504,7 @@ op_lbg011 = Blazing Rifle I/II + Anja Buster I/II/III (Anjanath)
 op_lbg012 = Bazel Typhoon I/II (Bazelgeuse)  
 
 ### Insect Glaive
+![](https://cdn.discordapp.com/attachments/500939877551177730/507386007654498304/unknown.png)
 **rod = Insect Glaive folder**
 
 **Base Models**  
@@ -553,6 +562,7 @@ mus021 = Bullshroud
 mus022 = Whispervesp  
 
 ### Sword and Shield
+![](https://cdn.discordapp.com/attachments/500939877551177730/507385423249670144/unknown.png)
 **one = Sword and Shield folder**
 
 **Base Models**  
@@ -591,6 +601,7 @@ op_one011 = Xeno Mabura (Xeno'jiiva)
 op_one013 = Girros Knife I/II + Malady's Tabar I/II/III (Great Girros)  
 
 ### Switch Axe
+![](https://cdn.discordapp.com/attachments/500939877551177730/507384901453086720/unknown.png)
 **saxe = Switch Axe folder**
 
 **Base Models**  
@@ -626,6 +637,7 @@ op_saxe011 = Xeno Martshu (Xeno'jiiva)
 op_saxe012 = Bazel Raider I/II (Bazelgeuse)  
 
 ### Dual Blades
+![](https://cdn.discordapp.com/attachments/500939877551177730/507384473327763466/unknown.png)
 **sou = Dual Blades folder**
 
 **Base Models**  
@@ -664,6 +676,7 @@ op_sou011 = Xeno Raqs (Xeno'jiiva)
 op_sou012 = Magda Ungulae I/II (Zorah Magdaros)  
 
 ### Long Sword
+![](https://cdn.discordapp.com/attachments/500939877551177730/507383773852205066/unknown.png)
 **swo = Long Sword folder**
 
 **Base Models**  
