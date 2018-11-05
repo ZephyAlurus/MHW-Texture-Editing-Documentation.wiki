@@ -3,7 +3,7 @@ Monster Hunter World's textures are all in .tex format. Photoshop and Gimp can't
 ## MHW Texture Converter
 First, you'll need a .tex converter to convert files to .dds. A good converter is ["A Better MHW Texture Converter"](https://www.nexusmods.com/monsterhunterworld/mods/440) By JodoZT.
 
-![](https://cdn.discordapp.com/attachments/500939877551177730/507441355862179850/unknown.png)
+[![](https://cdn.discordapp.com/attachments/500939877551177730/507441355862179850/unknown.png)](https://cdn.discordapp.com/attachments/500939877551177730/507441355862179850/unknown.png)
 
 After downloading, put MHWTexConverter_by_Jodo.exe in a folder of your choice. It is recommended to be put in a place that is easily accessible and not your MHW directory. This where you generally want to keep all your files you have edited or plan on editing so keeping it away from the MHW directory will make it easier to organize. In addition MHW may be on an SSD and putting editing files in an SSD may not be the best usage of your SSD's space. 
 
@@ -18,3 +18,7 @@ When you are done, you will need to reverse the process and put the .dds into th
 ## Editing with Photoshop
 
 ## Editing with Gimp
+
+### DDS plugin with Gimp
+Get the .dds plugin for Gimp [here](https://code.google.com/archive/p/gimp-dds/downloads).
+
