@@ -17,8 +17,17 @@ When you are done, you will need to reverse the process and put the .dds into th
 
 ## Editing with Photoshop
 
-## Editing with Gimp
+## Editing with GIMP
 
-### DDS plugin with Gimp
-Get the .dds plugin for Gimp [here](https://code.google.com/archive/p/gimp-dds/downloads).
+### DDS plugin with GIMP
+Get the .dds plugin for Gimp [here](https://code.google.com/archive/p/gimp-dds/downloads). Drop the plugin into your GIMP plugins directory in C:\Program Files\GIMP 2\lib\gimp\2.0\plug-ins.
+
+Open the selected texture .dds file in GIMP 
+
+### Editing BML files on GIMP
+
+Open the file, do not load pre-existing mipmaps, edit the texture, export as .dds with the compression settings as DXT1 and auto generate mipmaps.
+
+
+
 
