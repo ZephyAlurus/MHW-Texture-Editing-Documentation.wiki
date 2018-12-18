@@ -174,7 +174,6 @@ EM103 = Nergigante
 EM105 = Xeno'jiiva  
 EM106 = Zorah Magdaros  
 EM107 = Kulu-Ya-Ku  
-EM107_01 = Tzitzi-Ya-Ku  
 EM108 = Jyuratodus  
 EM109 = Tobi-Kadachi  
 EM110 = Paolumu  
@@ -186,7 +185,8 @@ EM115 = Vaal Hazak
 EM116 = Dodogama  
 EM117 = Kulve Taroth  
 EM118 = Bazelgeuse  
-EM121_01 = Unavailable  
+EM120 = Tzitzi-Ya-Ku  
+EM121 = Behemoth  
 EMS001 = Aptonoth  
 EMS002 = Apceros  
 EMS003 = Kelbi  
@@ -212,7 +212,7 @@ EMS060_01 = Magmacore
 EMS061 = Gajalaka  
 EMS061_02 = Golden Tribe  
 
-_Credit to MHVuze_
+_Credit to MHVuze and hexhexhex_
 
 ## List of Weapons
 
