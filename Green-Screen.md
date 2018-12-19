@@ -2,7 +2,7 @@ Before starting this tutorial you need to have [ReShade]( https://reshade.me/) a
 
 ## Installing the necessary files
 
- * First download Asterisk's Green Screen Setup (https://www.nexusmods.com/monsterhunterworld/mods/46). Select the version that suit your needs.
+ * First download Asterisk's Green Screen Setup (https://www.nexusmods.com/monsterhunterworld/mods/635). Select the version that suit your needs.
  * Download Valeour Green Screen ReShade Preset (https://github.com/Valeour/green-screen-depth).
 
 * Debug Map: It's a wide empty expanse, useful if you only want your character and or cat to be visible without having to deal with props and ground getting in the way.
