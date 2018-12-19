@@ -525,9 +525,9 @@ rod001 = Indigo Flash + Azure Bolt + Verdant Levin (Kirin)
 rod002 = Daora's Entom + Daora's Tethidine (Kushala Daora)  
 rod003 = Rathmaul + Firedance Rathmaul (Rathalos)  
 rod004 = Catastrophe's Light (Nergigante)  
-rod006 = Flammenkaefer + Flammenkaefer+ + Gnashing Flammenkaefer (Anjanath)  
-rod007 = Temptation's Trident + Vice (Odogaron)  
-rod008 = Bad Wing + Grunge Storm (Deviljho)  
+rod005 = Flammenkaefer + Flammenkaefer+ + Gnashing Flammenkaefer (Anjanath)  
+rod006 = Temptation's Trident + Vice (Odogaron)  
+rod007 = Bad Wing + Grunge Storm (Deviljho)  
 
 **Parts**  
 op_rod001 = Kulu Blade I/II/III + Ya-Ku Wrath I/II/III (Kulu-Ya-Ku)  
