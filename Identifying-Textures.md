@@ -229,6 +229,7 @@ bs_bow003 = Hunter's Bow I (Bone)
 bs_bow004 = Anja Arch (Bone II)  
 bs_bow005 = Gold Piercer (Kulve Taroth R6)  
 bs_bow006 = Taroth Arrow (Kulve Taroth R7+)  
+bs_bow007 = Empress Arrow (Lunastra)
 
 **Final Tier Models**  
 bow001 = Icesteel Bow + Daora's Sagittarii (Kushala)  
@@ -242,9 +243,9 @@ bow008 = Galebender + Cera Coilbender (Black Diablos)
 bow009 = Insurgent's Bow + Villainous Brace (Deviljho)
 
 **Parts**  
-op_bow001 = Nergal Whisper (Nergigante)  
+op_bow001 = Nergal Whisper (Nergigante)  + Empress Arrow "Ruin" (Lunastra)
 op_bow002 = Hazak Velos I/II (Vaal Hazak)  
-op_bow003 = Xeno Metora (Xeno'jiiva)  
+op_bow003 = Xeno Metora (Xeno'jiiva)  + Empress Arrow "Styx" (Lunastra)
 op_bow004 = Rathslinger I/II/III (Rathalos)  
 op_bow005 = Kulu Arrow I/II/III + Archer's Dance I/II/III (Kulu-Ya-Ku)  
 op_bow006 = Glacial Arrow I/II (Legiana)  
