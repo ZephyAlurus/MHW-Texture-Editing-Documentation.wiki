@@ -2,7 +2,7 @@ Thanks to RyuNStage and Jodo from the DMQW Modding group and TheCrazyT for their
 
 ## Pre-Requisites:
   * 010 Hex Editor.
-  * TheCrazyT MRL3 Research Template.
+  * [TheCrazyT mrl3 Research Template](https://github.com/TheCrazyT/MHW-Research).
   * The relevant mrl3 for the mod3 you are editing.
 
 ## Expand Counts, Update Reference:
