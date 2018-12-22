@@ -137,6 +137,7 @@ pl066_0010 = Bushi "Homura" (Layered)
 pl067_0000 = Samurai (Layered)  
 pl071_0000 = Dante α  
 pl072_0000 = Azure Starlord α  
+pl073_0000 = Drachen α  
 pl074_0000 = Blossom α  
 pl075_0000 = Diver α  
 pl076_0000 = Harvest α  
