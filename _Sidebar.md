@@ -1,4 +1,6 @@
 # [Home](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki)
+# General Tutorials:
+
 # Texture Tutorials:
   * [How to Obtain Textures](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/How-to-obtain-textures)
   * [Identifying Textures](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/Identifying-Textures)
