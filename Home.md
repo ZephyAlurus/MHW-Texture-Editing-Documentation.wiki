@@ -1,7 +1,6 @@
 Welcome to the MHW-Texture-Editing-Documentation wiki!
 
 ## Quick Questions
-_Ezekial_
 
 **1. WHERE DO I DROP MODS?**
 Usually mods come in zip folders, you extract them using programs like 7zip https://www.7-zip.org/download.html and dropping the nativePC folder inside into the monster hunter world directory: 
