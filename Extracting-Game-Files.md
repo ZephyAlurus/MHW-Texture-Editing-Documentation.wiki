@@ -9,24 +9,24 @@
 
 **2.** For both of these programs you will need to copy a file for it to function. 
 
- ![](https://i.imgur.com/W5RVQm3.png)
+ ![](https://cdn.discordapp.com/attachments/504364778630807562/526805866481975307/unknown.png)
 
 **3.** Where the application file is located you need to COPY this file to it. For example:
  
-![](https://i.imgur.com/FWzadSV.png)
+![](https://cdn.discordapp.com/attachments/504364778630807562/526805916629073937/unknown.png)
  
 **4.** For the World Chunk Tool all you need to do is drag the chunk folder onto the program and it will begin extracting in a CMD window. 
  
-![](https://i.imgur.com/RBQ7r63.png)
+![](https://cdn.discordapp.com/attachments/504364778630807562/526805953388216322/unknown.png)
 
 **5.** A dialogue will appear, you will need to hit enter. 
 
-![](https://i.imgur.com/MMgKfX1.png)
+![](https://cdn.discordapp.com/attachments/504364778630807562/526805983717228555/unknown.png)
  
 **6.** A new folder will appear with the extracted files. 
 
-![](https://i.imgur.com/eo0G8E7.png)
+![](https://cdn.discordapp.com/attachments/504364778630807562/526806025857269760/unknown.png)
  
 **7.** To use Jodo’s tool you just double click the application file (MHWNoChunk.exe) and drag the chunk file onto the window as instructed. 
 
-![](https://i.imgur.com/MrXadlj.png)
+![](https://cdn.discordapp.com/attachments/504364778630807562/526806063358541826/unknown.png)
