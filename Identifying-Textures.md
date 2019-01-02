@@ -27,10 +27,10 @@ BM.Tex - Bitmap textures that uses semi-transparent material.
 CMM.Tex - For amours: textures that determine what areas can be color customizable. (For other things they do different things including tinting and emission animations). 
 NM.Tex - Normal Map textures, Used to create depth on textures without changing the model.  
 EM.Tex - Emissions map textures, controls the intensity of light emitting from the object.  
-RMT.Tex - Roughness, Metallic, Transparency/SSS. 
-(Red is SSS, Green is metallic and Blue is roughness - thanks to *& and Dallagen). 
-FM.Tex - Fur textures. 
-(Blue is presence of fur, Red and Green determine directions of fur - thanks to *&). 
+RMT.Tex - Roughness, Metallic, Transparency/SSS.  
+(Red is SSS, Green is metallic and Blue is roughness - thanks to *& and Dallagen).  
+FM.Tex - Fur textures.  
+(Blue is presence of fur, Red and Green determine directions of fur - thanks to *&).  
 XM.Tex - Specular Map, reflections of a texture.  
 (Red is Reflections, Green is Specular - thanks to Vale-X). 
 
