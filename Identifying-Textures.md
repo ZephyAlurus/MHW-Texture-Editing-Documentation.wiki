@@ -24,7 +24,7 @@ Looking at all the files in the chunk/nativePC folder can be confusing and hard 
 
 BML.Tex - Bitmap texture, generally the bulk of what you'll see in game.  
 BM.Tex - Bitmap textures that uses semi-transparent material.  
-CMM.Tex - For amours: textures that determine what areas can be color customizable. (For other things they do different things including tinting and emission animations).
+CMM.Tex - For amours: textures that determine what areas can be color customizable. (For other things they do different things including tinting and emission animations). 
 NM.Tex - Normal Map textures, Used to create depth on textures without changing the model.  
 EM.Tex - Emissions map textures, controls the intensity of light emitting from the object.  
 RMT.Tex - Roughness, Metallic, Transparency/SSS. (Red is SSS, Green is metallic and Blue is roughness - thanks to *& and Dallagen). 
