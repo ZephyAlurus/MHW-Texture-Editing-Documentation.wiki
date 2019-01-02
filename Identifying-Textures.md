@@ -31,8 +31,7 @@ RMT.Tex - Roughness, Metallic, Transparency/SSS.
 (Red is SSS, Green is metallic and Blue is roughness - thanks to *& and Dallagen).  
 FM.Tex - Fur textures.  
 (Blue is presence of fur, Red and Green determine directions of fur - thanks to *&).  
-XM.Tex - Specular Map, reflections of a texture.  
-(Red is Reflections, Green is Specular - thanks to Vale-X). 
+XM.Tex - Specular Map, reflections of a texture.
 
 ## List of Armors  
 
