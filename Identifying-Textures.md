@@ -268,7 +268,7 @@ bs_caxe002 = Jyura Depth (Ore II)
 bs_caxe003 = Bone Strongarm (Bone)  
 bs_caxe004 = Jagras Strongarm + Girros Strongarm (Bone II)  
 bs_caxe005 = Gold Cutter (Kulve Taroth R6)  
-bs_caxe005 = Taroth Strongarm (Kulve Taroth R7+)  
+bs_caxe006 = Taroth Strongarm (Kulve Taroth R7+)  
 
 **Final Tier Models**  
 caxe001 = Daora's Casca + Daora's Thwartoise (Kushala)  
