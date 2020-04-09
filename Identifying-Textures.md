@@ -28,7 +28,7 @@ CMM.Tex - For amours: textures that determine what areas can be color customizab
 NM.Tex - Normal Map textures, Used to create depth on textures without changing the model.  
 EM.Tex - Emissions map textures, controls the intensity of light emitting from the object.  
 RMT.Tex - Roughness, Metallic, Transparency/SSS.  
-(Red is SSS, Green is metallic and Blue is roughness - thanks to *& and Dallagen).  
+(Red is Roughness, Green is metallic and Blue is Subsurface Scattering- thanks to *& and Dallagen).  
 FM.Tex - Fur textures.  
 (Blue is presence of fur, Red and Green determine directions of fur - thanks to *&).  
 XM.Tex - Specular Map, reflections of a texture.
